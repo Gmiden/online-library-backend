@@ -1,0 +1,3 @@
+CREATE SCHEMA library;
+CREATE SCHEMA orders;
+CREATE SCHEMA events;
